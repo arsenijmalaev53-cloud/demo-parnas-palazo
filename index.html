@@ -168,6 +168,13 @@ footer{padding:24px 0 40px;text-align:center;font-size:14px;opacity:.85}
 .mi-b{background:var(--pk);color:var(--fg);text-align:center;padding:54px 20px;border-top:3px solid var(--fg)}
 .mi-b h2{font-size:clamp(26px,5vw,40px)}
 @media (prefers-reduced-motion:reduce){.t-mirlove .mq div,.bd{animation:none}}
+
+/* Мобильная сетка: это правило должно быть после базовых правил .na-h/.ba-a/.mi-g */
+@media(max-width:720px){
+ .na-h,.ba-a,.mi-g{grid-template-columns:minmax(0,1fr)}
+ .na-h>div,.ba-a>div,.mi-g>div{min-width:0}
+ .arch{max-width:320px;margin:0 auto}
+}
 </style>
 </head>
 <body>
